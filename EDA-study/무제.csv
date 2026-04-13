@@ -1,0 +1,11 @@
+ID,Hospital Name,Bed Count,Type,Flag1,Flag2,Data1,Data2,Data3,Data4,Data5
+1,Chonnam National University Hospital,837,Tertiary,Y,N,266,89,76,73,71
+2,Chonnam National University Hwasun Hospital,603,Tertiary,Y,N,195,69,49,63,51
+3,Chungnam National University Hospital,1003,Tertiary,Y,N,319,96,95,88,88
+4,Jeju National University Hospital,518,General,Y,N,262,76,71,90,69
+5,Jeonbuk National University Hospital,910,Tertiary,Y,N,284,95,74,90,77
+6,Kangwon National University Hospital,520,General,Y,N,250,68,70,80,73
+7,Kyungpook National University Hospital,722,Tertiary,Y,N,309,99,82,91,92
+8,National Health Insurance Service Ilsan Hospital,673,General,Y,Y,318,95,92,97,84
+9,Pusan National University Hospital,850,Tertiary,Y,N,288,91,80,89,77
+10,Seoul National University Bundang Hospital,1031,Tertiary, Y, Y, 360, 100, 100, 100, 100
