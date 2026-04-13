@@ -1,0 +1,26 @@
+inputN1 = int(input('a1 입력 : '))
+inputR = int(input('공비 입력 : '))
+inputN = int(input('n 입력 : '))
+
+# valueN = 0
+# sumN = 0
+# n = 1
+#
+# while n <= inputN:
+#
+#     if n == 1 :
+#         valueN = inputN1
+#         sumN += valueN
+#         print('{}번째 항의 값 : {}'.format(n, sumN))
+#         n += 1
+#         continue
+#
+#     valueN *= inputR
+#     sumN += valueN
+#     print('{}번째 항의 값 : {}'.format(n, sumN))
+#     n += 1
+#
+# print('{}번째 항의 값 : {}'.format(inputN, sumN))
+
+sumN = inputN1 * (1 - (inputR ** inputN)) / (1 - inputR)
+print('{}번째 항의 값 : {}'.format(inputN, int(sumN)))
