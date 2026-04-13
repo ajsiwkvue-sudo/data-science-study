@@ -1,0 +1,10 @@
+print('hong gil dong')
+print('30살')
+print('korea seoul !!!')
+print('010-2345-1231')
+print('ajsiwkvue@naver.com')
+
+print('python study')
+print('도서 구업 : 2만원')
+print('외식 : 10,000원')
+print('친구야 안녕~~~')
